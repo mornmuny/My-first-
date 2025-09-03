@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <style>
+    /* ===== Reset & Base ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ===== Header ===== */
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      margin-left: 1.5rem;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #1abc9c;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                  url("https://picsum.photos/1600/900?grayscale") center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      padding: 0.7rem 1.5rem;
+      background: #1abc9c;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #16a085;
+    }
+
+    /* ===== About Section ===== */
+    .about {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .about h2 {
+      margin-bottom: 1rem;
+      color: #2c3e50;
+    }
+
+    .about p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    footer a img {
+      width: 40px;
+      margin: 0 10px;
+      vertical-align: middle;
+      transition: transform 0.3s;
+    }
+
+    footer a img:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <h1>Precedent Nyy</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero" id="home">
+    <div>
+      <h2>Welcome to My Website</h2>
+      <p>ក្រុមប្រឹក្សាបេះដូង by Nyy smos😜❤️.</p>
+      <button class="btn" onclick="sayHello()">Click Me</button>
+    </div>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+      This is a simple website built by President Nyy.  
+      Can I help u? nhea ss ke😜. bork kon srey ke😵‍💫.  
+      tver oy cr sl vnh🙄. sl ke alone😭
+    </p>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer id="contact">
+    <p>Follow me:</p>
+    <a href="https://www.facebook.com/kun.nyy2008" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+    </a>
+    <a href="https://t.me/modako_may_27" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="Telegram">
+    </a>
+  </footer>
+
+  <!-- ===== JavaScript ===== -->
+  <script>
+    function sayHello() {
+      alert("khom mes ke ot sl te🖕😜.");
+    }
+  </script>
+
+</body>
+</html>
+
